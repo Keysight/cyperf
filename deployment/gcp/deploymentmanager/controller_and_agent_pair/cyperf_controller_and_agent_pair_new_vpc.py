@@ -230,7 +230,7 @@ def GenerateConfig(context):
               "initializeParams": {
                   "sourceImage": 'projects/' + 'kt-nas-cyperf-dev' + '/global/images/' + context.properties['controllerSourceImage'],
                   "diskType": 'zones/' + zone + '/diskTypes/pd-standard',
-                  "diskSizeGb": "100",
+                  "diskSizeGb": "256",
                   "labels": {},
 				   },
               "diskEncryptionKey": {},
