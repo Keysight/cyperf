@@ -313,6 +313,14 @@ Ensure that the following configurations are appropriate, when configuring the C
 
 ## Releases
 
+- **CyPerf 27.0.0** - [December, 2026]
+    - Image URI (x86_64): 
+        - public.ecr.aws/keysight/cyperf-agent:release27.0.0
+        - public.ecr.aws/keysight/cyperf-agent:27.0.3.908
+    - Image URI (aarch64): 
+        - public.ecr.aws/keysight/cyperf-agent-aarch64:release27.0.0
+        - public.ecr.aws/keysight/cyperf-agent-aarch64:27.0.3.908
+
 - **CyPerf 26.1.0** - [September, 2026]
     - Image URI (x86_64): 
         - public.ecr.aws/keysight/cyperf-agent:release26.1.0
