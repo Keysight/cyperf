@@ -369,6 +369,13 @@ sudo docker load -i cyperf_agent_aarch64_ixstack_release_<version>.tar
 
 ## Releases
 
+- **CyPerf 27.0.0** - [December, 2026]
+    - Image URI:
+        - public.ecr.aws/keysight/cyperf-agent-dpdk:release27.0.0
+        - public.ecr.aws/keysight/cyperf-agent-dpdk:27.0.3.908
+        - public.ecr.aws/keysight/cyperf-agent-dpdk-aarch64:release27.0.0
+        - public.ecr.aws/keysight/cyperf-agent-dpdk-aarch64:27.0.3.908
+
 - **CyPerf 26.1.0** - [September, 2026]
     - Image URI:
         - public.ecr.aws/keysight/cyperf-agent-dpdk:release26.1.0
