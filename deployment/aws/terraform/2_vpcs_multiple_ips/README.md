@@ -73,10 +73,10 @@ The following table lists the parameters for this deployment.
 | aws_agent_machine_type    | c5.2xlarge                              |The machine type used for deploying the CyPerf agent.  |
 | agent_number   | 5                                       | Number of agents deployed per vpc |
 | ip_number   | 11                                      | Number of test IPs per agent |
-| mdw_version   | keysight-cyperf-controller-26-1-0       | The CyPerf controller image version. |
-| broker_version   | keysight-cyperf-controller-proxy-26-1-0 | The CyPerf controller proxy image version. |
-| agent_version       | keysight-cyperf-agent-26-1-0            | The CyPerf agent image version.   |
-| cyperf_release   | 26.1.0                                  | The version of the cyperf release. |
+| mdw_version   | keysight-cyperf-controller-27-0-0       | The CyPerf controller image version. |
+| broker_version   | keysight-cyperf-controller-proxy-27-0-0 | The CyPerf controller proxy image version. |
+| agent_version       | keysight-cyperf-agent-27-0-0            | The CyPerf agent image version.   |
+| cyperf_release   | 27.0.0                                  | The version of the cyperf release. |
 
 ## Destruction
 
