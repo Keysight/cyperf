@@ -1,4 +1,7 @@
 # About CyPerf Azure ARM Templates
+
+## Azure Marketplace scanning is in progress.
+
 ## Introduction
 Welcome to the GitHub repository for Keysight CyPerf ARM templates for deploying CyPerf with Azure portal.
 

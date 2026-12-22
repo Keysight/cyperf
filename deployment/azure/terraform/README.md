@@ -1,4 +1,7 @@
 # Terraform deployments
+
+## Azure Marketplace scanning is in progress.
+
 ## Introduction
 
 This is the Terraform approach for CyPerf Controller and CyPerf Agents in different cloud providers.

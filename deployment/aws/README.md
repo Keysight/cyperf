@@ -1,6 +1,7 @@
 # Manual AMI Deployment
 <!-- blank line -->
-	
+## Deployment using AWS Marketplace images is currently failing. The AWS Support team is investigating the issue.
+
 This section explains how to deploy Keysight CyPerf Controller, Agent, and Controller Proxy manually using AWS console.
 
 ## Step 1: Prerequisite

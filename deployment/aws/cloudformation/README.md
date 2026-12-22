@@ -1,4 +1,7 @@
 # About CyPerf AWS CloudFormation Templates
+
+## Deployment using AWS Marketplace images is currently failing. The AWS Support team is investigating the issue.
+
 ## Introduction
 Welcome to the GitHub repository for Keysight CyPerf’s CloudFormation templates for deploying CyPerf with Amazon Web Services. 
 
